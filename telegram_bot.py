@@ -3,7 +3,8 @@
 from brain import brain
 from telegram.ext import ApplicationBuilder, MessageHandler, filters
 
-TOKEN = "PUT_YOUR_TELEGRAM_TOKEN_HERE"
+TOKEN = "8664349016:AAEvYhsV63poHD_u9WSLuiJgQfnBiU8xumo
+"
 
 
 async def handle_message(update, context):
